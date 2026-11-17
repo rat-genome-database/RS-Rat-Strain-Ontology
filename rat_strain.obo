@@ -1,15 +1,15 @@
 format-version: 1.2
-data-version: releases/2026-10-10
-date: 10:10:2026 20:13
+data-version: releases/2026-11-14
+date: 14:11:2026 20:13
 saved-by: sjwang
-auto-generated-by: --RGD OBO FILE GENERATOR -- build 2026-07-29 --
+auto-generated-by: --RGD OBO FILE GENERATOR -- build 2026-10-26 --
 synonymtypedef: DISPLAY_SYNONYM "term name abbreviation, used for display" EXACT
 default-namespace: rat_strain_ontology
 ontology: rs
 property_value: dc:creator "Rajni Nigam" xsd:string
 property_value: dc:creator "Shur-Jen Wang" xsd:string
 property_value: dc:creator "Victoria Petri" xsd:string
-property_value: owl:versionInfo "2026-10-10" xsd:string
+property_value: owl:versionInfo "2026-11-14" xsd:string
 property_value: terms:license https://creativecommons.org/licenses/by/4.0/
 
 [Term]
@@ -876,7 +876,7 @@ is_a: RS:0000125 ! PD
 
 [Term]
 id: RS:0000127
-name: BN.PD-(D8Rat39-D8Rat35),SHR-(D4Mgh2-Cd36),SHR-(D20Wox3-D20Mgh5)/Cub
+name: BN.PD-(D8Rat39-D8Rat35).SHR-(D4Mgh2-Cd36)(D20Wox3-D20Mgh5)/Cub
 synonym: "BN-Lx 1K" RELATED []
 synonym: "RGD ID: 728147" RELATED []
 is_a: RS:0000235 ! BN.PD-(D8Rat39-D8Rat35)/Cub
@@ -8697,7 +8697,7 @@ creation_date: 2013-08-27T02:58:36Z
 
 [Term]
 id: RS:0001205
-name: BN.PD-(D8Rat39-D8Rat35),SHR-(D2Mit4-D2Rat28),SHR-(D2Rat103-D2Rat107)/Cub
+name: BN.PD-(D8Rat39-D8Rat35).SHR-(D2Mit4-D2Rat28)(D2Rat103-D2Rat107)/Cub
 synonym: "BN-Lx.SHR2" RELATED []
 synonym: "RGD ID: 1581619" RELATED []
 is_a: RS:0000235 ! BN.PD-(D8Rat39-D8Rat35)/Cub
@@ -47237,6 +47237,38 @@ synonym: "RGD ID: 741143058" EXACT []
 is_a: RS:0001888 ! F344-Cyp7b1Tn(sb-T2/Bart3)2.306Mcwi
 created_by: shurjenw
 creation_date: 2026-10-08T10:38:52Z
+
+[Term]
+id: RS:0005723
+name: BN.PD-(D8Rat39-D8Rat35).SHR-(D2Rat19-D2Rat27)(D2Rat79-D2Rat37)(D2Mgh16-tel)/Cub
+synonym: "RGD ID: 742384565" EXACT []
+is_a: RS:0000235 ! BN.PD-(D8Rat39-D8Rat35)/Cub
+created_by: shurjenw
+creation_date: 2026-10-30T11:33:55Z
+
+[Term]
+id: RS:0005724
+name: BN.PD-(D8Rat39-D8Rat35).SHR-(D2Rat135-D2Mit17)(D2Mit8-D2Rat236)/Cub
+synonym: "RGD ID: 742384564" EXACT []
+is_a: RS:0000235 ! BN.PD-(D8Rat39-D8Rat35)/Cub
+created_by: shurjenw
+creation_date: 2026-10-30T11:36:52Z
+
+[Term]
+id: RS:0005725
+name: SD-Ppargtm1Soar
+synonym: "RGD ID: 742384576" EXACT []
+is_a: RS:0004193 ! HsdHot:SD mutants
+created_by: shurjenw
+creation_date: 2026-11-03T12:49:44Z
+
+[Term]
+id: RS:0005726
+name: SD-Dmdem2Ins
+synonym: "RGD ID: 742469165" EXACT []
+is_a: RS:0003954 ! SD (CRISPR/Cas9) mutants
+created_by: shurjenw
+creation_date: 2026-11-12T09:55:11Z
 
 [Typedef]
 id: part_of
