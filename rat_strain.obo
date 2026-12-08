@@ -1,6 +1,6 @@
 format-version: 1.2
-data-version: releases/2026-11-14
-date: 14:11:2026 20:13
+data-version: releases/2026-12-05
+date: 05:12:2026 20:13
 saved-by: sjwang
 auto-generated-by: --RGD OBO FILE GENERATOR -- build 2026-10-26 --
 synonymtypedef: DISPLAY_SYNONYM "term name abbreviation, used for display" EXACT
@@ -9,7 +9,7 @@ ontology: rs
 property_value: dc:creator "Rajni Nigam" xsd:string
 property_value: dc:creator "Shur-Jen Wang" xsd:string
 property_value: dc:creator "Victoria Petri" xsd:string
-property_value: owl:versionInfo "2026-11-14" xsd:string
+property_value: owl:versionInfo "2026-12-05" xsd:string
 property_value: terms:license https://creativecommons.org/licenses/by/4.0/
 
 [Term]
@@ -47269,6 +47269,14 @@ synonym: "RGD ID: 742469165" EXACT []
 is_a: RS:0003954 ! SD (CRISPR/Cas9) mutants
 created_by: shurjenw
 creation_date: 2026-11-12T09:55:11Z
+
+[Term]
+id: RS:0005727
+name: SD-Nfkb2em1Ced
+synonym: "RGD ID: 742759805" EXACT []
+is_a: RS:0003954 ! SD (CRISPR/Cas9) mutants
+created_by: shurjenw
+creation_date: 2026-12-04T09:47:38Z
 
 [Typedef]
 id: part_of
